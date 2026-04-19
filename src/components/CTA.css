@@ -1,0 +1,194 @@
+.cta {
+  padding: 100px 24px;
+  background: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+.cta__blob--1 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, #F9A8D4, #EC4899);
+  top: -80px; left: -80px;
+}
+.cta__blob--2 {
+  width: 350px; height: 350px;
+  background: radial-gradient(circle, #DDD6FE, #8B5CF6);
+  bottom: -60px; right: -60px;
+}
+
+.cta__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.cta__content { }
+
+.cta__title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.cta__subtitle {
+  font-size: 1rem;
+  color: var(--color-text-body);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.cta__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cta__form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cta__label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.cta__input {
+  padding: 13px 16px;
+  border: 1.5px solid rgba(236, 72, 153, 0.2);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text);
+  background: white;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+  appearance: none;
+}
+
+.cta__input::placeholder { color: #C4B5CB; }
+
+.cta__input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.12);
+}
+
+.cta__select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23831843' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+}
+
+.cta__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 32px;
+  background: linear-gradient(135deg, #EC4899, #8B5CF6);
+  color: white;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 6px 24px rgba(236, 72, 153, 0.35);
+  margin-top: 4px;
+}
+
+.cta__submit:hover {
+  box-shadow: 0 10px 32px rgba(236, 72, 153, 0.5);
+  transform: translateY(-2px);
+}
+
+.cta__submit:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.cta__note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+/* Features side */
+.cta__features {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cta__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  background: white;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+  cursor: default;
+}
+
+.cta__feature:hover {
+  transform: translateX(4px);
+  border-color: rgba(236, 72, 153, 0.3);
+  box-shadow: var(--shadow-card);
+}
+
+.cta__feature-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(253, 242, 248, 1);
+  border: 1px solid rgba(236, 72, 153, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.cta__feature-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.cta__feature-desc {
+  font-size: 0.8rem;
+  color: var(--color-text-body);
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .cta__container { grid-template-columns: 1fr; gap: 48px; }
+}
+@media (max-width: 640px) {
+  .cta { padding: 60px 16px; }
+}

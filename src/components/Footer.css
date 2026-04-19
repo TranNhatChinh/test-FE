@@ -1,0 +1,136 @@
+.footer {
+  background: #2D0A1E;
+  padding: 72px 24px 0;
+  color: #E9D5E8;
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr;
+  gap: 64px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid rgba(249, 168, 212, 0.12);
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+}
+
+.footer__logo span { color: white; }
+.footer__logo span span { color: #F9A8D4; }
+
+.footer__tagline {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: #B08AB5;
+  margin-bottom: 24px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__social {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(249, 168, 212, 0.08);
+  border: 1px solid rgba(249, 168, 212, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D4A0CC;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.footer__social:hover {
+  background: rgba(236, 72, 153, 0.2);
+  border-color: rgba(236, 72, 153, 0.4);
+  color: #F9A8D4;
+  transform: translateY(-2px);
+}
+
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.footer__link-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: white;
+  margin-bottom: 16px;
+  font-family: var(--font-body);
+}
+
+.footer__link-group ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__link {
+  font-size: 0.875rem;
+  color: #B08AB5;
+  transition: color 0.2s ease;
+}
+
+.footer__link:hover {
+  color: #F9A8D4;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer__copy {
+  font-size: 0.82rem;
+  color: #7A5A7A;
+}
+
+.footer__legal {
+  display: flex;
+  gap: 20px;
+}
+
+.footer__legal-link {
+  font-size: 0.82rem;
+  color: #7A5A7A;
+  transition: color 0.2s ease;
+}
+
+.footer__legal-link:hover {
+  color: #F9A8D4;
+}
+
+@media (max-width: 1024px) {
+  .footer__top { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 640px) {
+  .footer__links { grid-template-columns: 1fr 1fr; }
+  .footer__bottom { flex-direction: column; text-align: center; }
+  .footer { padding: 48px 16px 0; }
+}
